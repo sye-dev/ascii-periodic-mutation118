@@ -3,7 +3,7 @@ A 10-Stage Survival Gauntlet RPG based on the Periodic Table of Elements.
 
 
 PERIODIC MUTATION 118
-Project Lead & Main Engine Architect: Salvador John Patrick
+Project Lead & Main Engine Architect: Sye
 Collaborators: [Your Teammate's Name Here]
 
 Project Overview
